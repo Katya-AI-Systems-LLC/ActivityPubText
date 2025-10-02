@@ -74,6 +74,7 @@ Simple example of implementing ActivityPub.
 * [dsblank/activitypub](https://github.com/dsblank/activitypub) - Prototyping a Python ActivityPub distributed server in Tornado.
 * [pylodon](https://github.com/rowanlupton/pylodon) - Flask-based ActivityPub server implementation.
 * [dariusk/express-activitypub](https://github.com/dariusk/express-activitypub) - A very simple reference implementation of an ActivityPub server using Express.js.
+* [edent/activity-bot](https://gitlab.com/edent/activity-bot/) - A minimal Activity Pub Server primary for Bot hosting.
 
 ## Libraries
 A little help for implementing ActivityPub.
